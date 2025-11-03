@@ -1,0 +1,28 @@
+* Cgoogle.el
+
+Cgoogle is an emacs package designed to C developer who wish to bring haskell features to eamcs. This is primarily inspired by hoogle from haskell.
+
+Prerequistes:
+- C tags
+- Emacs (>= 25.1)
+
+** Usage
+The way we use the program is like this
+#+begin_src lisp
+  M-x cgoogle-index-file     - Index a C/H file
+  M-x cgoogle-search         - Search by name or signature
+  M-x cgoogle-check-ctags    - Verify ctags
+#+end_src
+
+We also have customizable variables and functions so that you can auto-load custom headers from start up.
+
+#+begin_src lisp
+  (defcustom cgoogle-stdlib-essential-headers) ;; Can be used to set specific headers
+  (defcustom cgoogle-index-stdlib-on-load)     ;; This can be used to either set loading stdlib at start up of emacs
+#+end_src
+
+** License
+This project is under the MIT license so people are free to use it.
+
+Author: xsoder
+Copyright (C) 2025
